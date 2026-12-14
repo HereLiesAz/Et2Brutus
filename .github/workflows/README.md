@@ -11,6 +11,5 @@ A grey unknown badge means no recorded outcome. No logs are stored in this READM
 | Workflow | Execution | Outcome |
 | --- | --- | --- |
 | Merged Build &amp; Release | Local | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/963515961?workflow=.github%2Fworkflows%2Fbuild-release.yml)](https://workflows.hereliesaz.workers.dev/outcome/963515961?workflow=.github%2Fworkflows%2Fbuild-release.yml&view=run) |
-| Jules Issue Handler | Local | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/963515961?workflow=.github%2Fworkflows%2Fjules.yml)](https://workflows.hereliesaz.workers.dev/outcome/963515961?workflow=.github%2Fworkflows%2Fjules.yml&view=run) |
 
 <!-- central-workflow-outcomes:end -->
